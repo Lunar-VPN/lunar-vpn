@@ -22,5 +22,4 @@ Slow download? Try the other link. Each release lists the SHA-256 checksums of i
 ## Included software
 
 - [Xray-core](https://github.com/XTLS/Xray-core) 26.12.22, unchanged, [Mozilla Public License 2.0](licenses/xray.txt). Its source code is at the link.
-- [Hysteria](https://github.com/apernet/hysteria) 2.14.1, unchanged, [MIT License](licenses/hysteria.txt)
 - [Wintun](https://www.wintun.net) (Windows), unchanged, [its own license](licenses/wintun.txt)
