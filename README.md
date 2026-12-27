@@ -4,10 +4,10 @@
 
 Privacy from a calmer orbit. One key, one button. No email, no password, nothing to configure.
 
-| | Download |
-| --- | --- |
-| **Windows** 10 or later | [Lunar-VPN-Windows.exe](https://github.com/Lunar-VPN/lunar-vpn/releases/latest/download/Lunar-VPN-Windows.exe) |
-| **Android** 8 or later | [Lunar-VPN-Android.apk](https://github.com/Lunar-VPN/lunar-vpn/releases/latest/download/Lunar-VPN-Android.apk) |
+| | From GitHub | From lunarvpn.cc |
+| --- | --- | --- |
+| **Windows** 10 or later | [Lunar-VPN-Windows.exe](https://github.com/Lunar-VPN/lunar-vpn/releases/latest/download/Lunar-VPN-Windows.exe) | [Same file](https://lunarvpn.cc/download/Lunar-VPN-Windows.exe) |
+| **Android** 8 or later | [Lunar-VPN-Android.apk](https://github.com/Lunar-VPN/lunar-vpn/releases/latest/download/Lunar-VPN-Android.apk) | [Same file](https://lunarvpn.cc/download/Lunar-VPN-Android.apk) |
 
 You need an access key from a Lunar seller. It starts with `LUNAR-`. More at [lunarvpn.cc](https://lunarvpn.cc).
 
@@ -17,7 +17,7 @@ You need an access key from a Lunar seller. It starts with `LUNAR-`. More at [lu
 
 **Android:** open the file and allow your browser to install apps.
 
-Each release lists the SHA-256 checksums of its files.
+Slow download? Try the other link. Each release lists the SHA-256 checksums of its files.
 
 ## Included software
 
