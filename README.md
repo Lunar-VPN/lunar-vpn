@@ -1,3 +1,5 @@
+<p align="center"><img src="images/banner.png" alt="Lunar VPN" width="640"></p>
+
 # Lunar VPN
 
 Privacy from a calmer orbit. One key, one button. No email, no password, nothing to configure.
